@@ -1,11 +1,4 @@
-spring.application.name=Estoque
-
-INSERT INTO food (name, expiration_date, quantity) 
-VALUES ('Apple', '2025-12-31', 10);
-
-// application.yml
-/*
-spring:
+ spring:
   datasource:
     url: jdbc:h2:mem:testdb
     driver-class-name: org.h2.Driver
@@ -14,10 +7,3 @@ spring:
   h2:
     console:
       enabled: true
-  jpa:
-  database-plataform: org.hibernate.dialect.H2Dialect
-  hibertnate:
-    ddl-auto: validate
-    show-sql: true
-  flyway:
-    enabled: true

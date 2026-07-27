@@ -12,11 +12,7 @@ import java.time.LocalDate;
 @Table(name = "food_table")
 public class Food {
 
-    public Food(Long id, String name, Integer quantity, LocalDate expirationDate) {
-        this.id = id;
-        this.name = name;
-        this.quantity = quantity;
-        this.expirationDate = expirationDate;
+    public Food() {
     }
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
